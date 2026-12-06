@@ -1,0 +1,136 @@
+/* Progressive enhancement only: entrance targets are visible in ordinary CSS. */
+.motion-scope {
+  display: contents;
+}
+.home-page .eyebrow[data-reveal] {
+  display: inline-block;
+}
+.silk-folds {
+  inset: -12%;
+  width: 124%;
+  height: 124%;
+}
+.silk-flow {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+}
+.silk-orb {
+  animation-duration: 6s;
+}
+.silk-flow-front {
+  animation: silk-flow-front 10s ease-in-out -2.5s infinite;
+}
+.silk-flow-back {
+  animation: silk-flow-back 12s ease-in-out -6s infinite;
+}
+@keyframes silk-flow-front {
+  0%, 100% { transform: translate(-25px, 14px) rotate(-8deg) scale(1.06); }
+  50% { transform: translate(45px, -20px) rotate(10deg) scale(1.16); }
+}
+@keyframes silk-flow-back {
+  0%, 100% { transform: translate(30px, -15px) rotate(8deg) scale(1.14); }
+  50% { transform: translate(-45px, 24px) rotate(-10deg) scale(1.04); }
+}
+
+.home-closing {
+  position: relative;
+  isolation: isolate;
+}
+.closing-liquid {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(780px, 100%);
+  height: 260px;
+  transform: translateX(-50%);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  /* Keep the accent local and soften its perimeter, not the text. */
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 72%);
+}
+.liquid-shape {
+  position: absolute;
+  width: clamp(180px, 38vw, 340px);
+  height: 170px;
+  opacity: .52;
+  background: radial-gradient(ellipse at 30% 25%, #73acff85, transparent 60%),
+    linear-gradient(135deg, #123678 10%, #2866db 50%, #0d224d 90%);
+  border-radius: 36% 64% 61% 39% / 46% 37% 63% 54%;
+}
+.liquid-shape-one {
+  top: 20px;
+  left: 4%;
+  animation: liquid-float-one 8s ease-in-out -2s infinite;
+}
+.liquid-shape-two {
+  top: 36px;
+  right: 4%;
+  opacity: .42;
+  border-radius: 63% 37% 34% 66% / 38% 58% 42% 62%;
+  animation: liquid-float-two 10s ease-in-out -5s infinite;
+}
+@keyframes liquid-float-one {
+  0%, 100% { transform: translate(-30px, 14px) rotate(-22deg) scale(.9, 1.08); }
+  50% { transform: translate(70px, -18px) rotate(24deg) scale(1.15, .9); }
+}
+@keyframes liquid-float-two {
+  0%, 100% { transform: translate(35px, -14px) rotate(24deg) scale(1.12, .9); }
+  50% { transform: translate(-70px, 22px) rotate(-25deg) scale(.9, 1.12); }
+}
+/* JS opts decoration into motion only while visible and allowed. */
+.ambient-motion .silk-orb,
+.ambient-motion .silk-flow,
+.ambient-motion .liquid-shape {
+  animation-play-state: paused;
+}
+.ambient-motion[data-moving="true"] .silk-orb,
+.ambient-motion[data-moving="true"] .silk-flow,
+.ambient-motion[data-moving="true"] .liquid-shape {
+  animation-play-state: running;
+}
+[data-motion-stopped="true"] .ambient-motion :is(.silk-orb, .silk-flow, .liquid-shape) {
+  animation-play-state: paused;
+}
+.motion-control {
+  margin-top: 8px;
+  min-height: 36px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: #aabbd5;
+  font-size: 11px;
+  text-underline-offset: 4px;
+}
+.motion-control:hover:not(:disabled),
+.motion-control:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+}
+.motion-control:disabled {
+  cursor: default;
+}
+/* Effective preference already includes the system default and explicit opt-in. */
+[data-motion-stopped="false"] :is(.home-page, .dashboard-page) .primary-button {
+  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+[data-motion-stopped="false"] :is(.home-page, .dashboard-page) .text-button svg {
+  transition: transform 180ms ease;
+}
+[data-motion-stopped="false"] :is(.home-page, .dashboard-page) .primary-button:focus-visible:not(:disabled) {
+  transform: translateY(-2px);
+}
+[data-motion-stopped="false"] :is(.home-page, .dashboard-page) .text-button:focus-visible svg {
+  transform: translateX(3px);
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-motion-stopped="false"] :is(.home-page, .dashboard-page) .primary-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
+  [data-motion-stopped="false"] :is(.home-page, .dashboard-page) .text-button:hover svg {
+    transform: translateX(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion-override="true"]) .ambient-motion * { animation: none !important; }
+}

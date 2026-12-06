@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-20T14:12:59.8670306Z",
+  "title": "Design System: Retive",
+  "extensions": {
+    "iconography": {
+      "color": "#ffffff",
+      "treatment": "Flat white outline icons and Ethereum across all routes; only .brand-ethereum renders through brightness(0) invert(1). Source SVGs remain unchanged.",
+      "exceptions": "Base, Reactive, Retive, and wallet-provider logos retain original colors; silk artwork and semantic status surfaces are unchanged."
+    },
+    "shadows": [
+      { "name": "hero-rest", "value": "0 12px 80px #00000020", "purpose": "Ambient separation beneath the position card." },
+      { "name": "home-preview", "value": "0 22px 65px #00000030", "purpose": "Depth beneath the illustrative home position." },
+      { "name": "action-rest", "value": "0 8px 24px #3874f52e", "purpose": "Localized primary-action glow." },
+      { "name": "action-hover", "value": "0 8px 27px #3874f54a", "purpose": "Primary-action hover feedback." },
+      { "name": "risk-edge", "value": "0 -5px 23px -14px #edb35a", "purpose": "Amber at-risk edge." },
+      { "name": "recovery-flash", "value": "0 0 35px #54d6b944", "purpose": "Initial keyframe of the single recovery animation." },
+      { "name": "wallet-dropdown", "value": "0 20px 60px #0008", "purpose": "Anchored opaque wallet picker; no modal backdrop." }
+    ],
+    "motion": [
+      { "name": "silk-fold-flow", "value": "10s / 12s ease-in-out infinite; negative start offsets", "purpose": "Larger opposing SVG fold transforms with 12% overscan; metrics stay stationary. Pause off-screen, in hidden tabs, or on user request." },
+      { "name": "home-reveal", "value": "520ms cubic-bezier(.2,.7,.2,1); 14px; 70–80ms stagger", "purpose": "Native one-time fade/slide; visible without setup. Focus cancels the entrance. No Docs animation." },
+      { "name": "dashboard-reveal", "value": "320ms; 10px; 0/70/140ms delay", "purpose": "Initial heading/safety/monitor/activity entrances. No replay on polling or Demo updates; asynchronous Live content stays static." },
+      { "name": "closing-liquid", "value": "8s / 10s ease-in-out infinite; opacity .52 / .42; 100–105px travel", "purpose": "Two irregular blue-gradient shapes behind the closing headline, localized in a 780px-max by 260px masked area." },
+      { "name": "motion-preference", "value": "footer pause / system reduced motion / viewport and document visibility", "purpose": "Heika requested automatic motion without footer opt-in: default on, including reduced-motion systems, through the shared HTML override. Footer Pause/Resume and off-screen/background pausing remain; reload restores on. No Demo/Live data changes." },
+      { "name": "action-lift", "value": "180ms ease; 2px lift / 3px arrow travel", "purpose": "Home/Dashboard enabled primary actions and text links; keyboard equivalent, reduced-motion and pause aware." },
+      { "name": "navbar-compact", "value": "260ms ease", "purpose": "Past 64px, transition the full navbar to a centered links-and-wallet glass rectangle. Stable shell prevents page reflow; reduced motion disables transitions." },
+      { "name": "control-feedback", "value": "background 0.2s, border-color 0.2s, box-shadow 0.2s", "purpose": "Enabled button feedback." },
+      { "name": "silk-drift", "value": "6s ease-in-out infinite alternate", "purpose": "Each orb's directional leg; full out-and-back cycle is 12 seconds." },
+      { "name": "health-marker", "value": "left 0.65s cubic-bezier(0.2, 0.8, 0.2, 1)", "purpose": "Illustrative health scale movement." },
+      { "name": "recovery", "value": "1.3s ease-out", "purpose": "One-shot demo recovery flash." },
+      { "name": "network-loading", "value": "0.85s ease-in-out infinite alternate", "purpose": "Active Demo network-logo outline pulse; static for reduced motion. Completion/skipped notice follows." }
+    ],
+    "breakpoints": [
+      { "name": "inherited-wide-min", "value": "1450px" },
+      { "name": "wide-header-max", "value": "1280px" },
+      { "name": "compact-layout-max", "value": "1100px" },
+      { "name": "two-row-navbar-max", "value": "960px" },
+      { "name": "inherited-compact-max", "value": "1050px" },
+      { "name": "mobile-layout-max", "value": "760px" },
+      { "name": "stacked-position-max", "value": "540px" },
+      { "name": "inherited-narrow-max", "value": "480px" },
+      { "name": "compact-content-max", "value": "360px" }
+    ],
+    "brandAssets": [
+      { "name": "retive-full", "path": "frontend/public/brands/retive-full.png", "source": "Heika-supplied original", "dimensions": "827x292", "displayWidth": "128px; 100px at <=540px", "purpose": "Navbar and footer: original blue symbol and white lettering, transparent crop, no extra period. Footer width stays 128px." },
+      { "name": "retive-mark", "path": "frontend/public/brands/retive-mark.png", "source": "Heika-supplied original", "dimensions": "325x325", "displayWidth": "48px favicon", "purpose": "Icon-only placements: cropped symbol without lettering. Favicon derives from this at 48px; footer uses the full logo." }
+    ],
+    "layout": [
+      { "name": "home-wrapper", "value": "1240px", "purpose": "Maximum border-box width including side padding." },
+      { "name": "dashboard-wrapper", "value": "1064px", "purpose": "Maximum border-box width including side padding." },
+      { "name": "docs-wrapper", "value": "1180px", "purpose": "Maximum border-box width including side padding." },
+      { "name": "position-columns", "value": "1.25fr 1fr", "purpose": "Left health score, right stacked metrics; one column at 540px." },
+      { "name": "dashboard-order", "value": "safety controls / health card / activity", "purpose": "Same DOM and visual order in both modes. Demo guard strip removed; Live retains delivery-unverified status before configuration." },
+      { "name": "sticky-navbar", "value": "top:0; z-index:15; min-height:84px", "purpose": "Centered page links in a balanced 1fr auto 1fr desktop grid. At <=960px, brand/actions above centered links in two rows. Full controls are visible at the top. Past 64px, compact to a 360px-max by 60px glass rectangle at top:12px; only links and wallet remain. Testnet badge stays in footer." },
+      { "name": "wallet-dropdown", "value": "min(360px, 100vw - 32px)", "purpose": "Right-aligned 16px below wallet trigger, opaque, viewport-height bounded, no backdrop." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Opaque electric-blue action. Simulation/reset sits beside the Dashboard heading, not in the navbar.",
+      "html": "<button class=\"ds-primary\">Open dashboard</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;font-weight:500;background:#3874f5;color:#fff;padding:13px 21px;min-height:44px;border:1px solid #709aff65;border-radius:999px;box-shadow:0 8px 24px #3874f52e;cursor:pointer}.ds-primary:hover:not(:disabled){background:#4c84ff;box-shadow:0 8px 27px #3874f54a}.ds-primary:focus-visible{outline:2px solid #8db5ff;outline-offset:5px}.ds-primary:disabled{opacity:.78;cursor:not-allowed}"
+    },
+    {
+      "name": "Wallet pill",
+      "kind": "button",
+      "refersTo": "wallet-trigger",
+      "description": "Primary-blue wallet pill opens an anchored non-modal dropdown with wallet-provided logos and a 160ms, 4px entrance. Reduced motion disables the entrance. At <=540px and when scrolled, the trigger is a blue 44px icon with accessible text.",
+      "html": "<button class=\"ds-wallet\">Connect wallet</button>",
+      "css": ".ds-wallet{font-family:Inter,sans-serif;font-size:12px;font-weight:400;color:#fff;padding:11px 17px;min-height:40px;border:1px solid #ffffff1c;border-radius:99px;background:#3874f5;cursor:pointer;transition:background-color 150ms ease}.ds-wallet:hover{background:#4c84ff;border-color:#ffffff40}.ds-wallet:focus-visible{outline:2px solid #8db5ff;outline-offset:5px}"
+    },
+    {
+      "name": "Route navigation",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Home, Dashboard, and Docs; original 12px desktop, 11px mobile. Always visible and centered; full header uses a second row at <=960px. At the top, the active link has a glass pill. After scrolling, a shared compact glass shell replaces it; active link uses an underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Preview navigation\"><a href=\"/\">Home</a><a href=\"/dashboard\" aria-current=\"page\">Dashboard</a><a href=\"/docs\">Docs</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:8px}.ds-nav a{display:inline-flex;align-items:center;min-height:40px;padding:10px 15px;border:1px solid transparent;border-radius:99px;font-family:Inter,sans-serif;font-size:12px;color:#a7b4ca;text-decoration:none}.ds-nav a[aria-current]{background:#ffffff14;border-color:#ffffff35;color:#fff;backdrop-filter:blur(12px) saturate(140%);box-shadow:inset 0 1px 0 #ffffff20}.ds-nav a:not([aria-current]):hover{color:#fff;background:#ffffff08}@supports not (backdrop-filter:blur(12px)){.ds-nav a[aria-current]{background:#1c2638}}@media(prefers-reduced-transparency:reduce){.ds-nav a[aria-current]{background:#1c2638;backdrop-filter:none}}.ds-nav a:focus-visible{outline:2px solid #8db5ff;outline-offset:5px}"
+    },
+    {
+      "name": "Mode selector",
+      "kind": "button",
+      "refersTo": "mode-selected",
+      "description": "Demo and Live are explicit mutually exclusive modes; the simulation action is separate.",
+      "html": "<div class=\"ds-mode\" role=\"group\" aria-label=\"Dashboard mode\"><button aria-pressed=\"true\">Demo</button><button aria-pressed=\"false\">Live</button></div>",
+      "css": ".ds-mode{display:inline-flex;padding:4px;border:1px solid rgba(255,255,255,.075);background:#060913;border-radius:99px}.ds-mode button{font-family:Inter,sans-serif;font-size:11px;color:#a9b7ce;background:transparent;border:0;border-radius:99px;padding:7px 12px;min-height:32px;cursor:pointer}.ds-mode button[aria-pressed=true]{background:#1b2c48;color:#fff}.ds-mode button:focus-visible{outline:2px solid #8db5ff;outline-offset:5px}"
+    },
+    {
+      "name": "Healthy position badge",
+      "kind": "chip",
+      "refersTo": "status-healthy",
+      "description": "Dashboard status uses an opaque, high-contrast rounded rectangle; risk uses #503818 with #ffdfa3 text. Home keeps its old badge. Position health is not proof of protection.",
+      "html": "<span class=\"ds-healthy\">Position healthy</span>",
+      "css": ".ds-healthy{display:inline-flex;align-items:center;gap:5px;font-family:Inter,sans-serif;font-size:11px;font-weight:500;border:0;border-radius:10px;padding:9px 12px;min-height:34px;background:#153d36;color:#dcfff1;white-space:nowrap}"
+    },
+    {
+      "name": "Documentation callout",
+      "kind": "card",
+      "refersTo": "docs-callout",
+      "description": "Quiet reading-surface context with a blue left border; no glass or decorative motion.",
+      "html": "<aside class=\"ds-callout\">Connecting a wallet reads its position. It does not enroll that wallet in protection.</aside>",
+      "css": ".ds-callout{font-family:Inter,sans-serif;font-size:13px;font-weight:400;line-height:1.9;color:#b0bed3;background:#0d1423;border-left:2px solid #3874f5;padding:18px 20px;border-radius:0 10px 10px 0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Institutional Dark Minimalism",
+    "overview": "A preserved blue silk-wave identity across an expressive Home, focused two-column Dashboard, and quiet Docs. Simulated and on-chain data remain visibly separate.",
+    "keyCharacteristics": [
+      "Silk-blue atmosphere stays in the position surface, with a localized liquid-blue accent behind Home's closing headline.",
+      "The dashboard headline sits outside the card; safety controls precede the monitor, activity follows.",
+      "Testnet notices are concentrated in the footer; functional Demo and Live states stay explicit.",
+      "Full navbar shows Demo/Live and wallet; scrolled glass navbar shows only links and a wallet icon. Simulation/reset stays beside the Dashboard heading.",
+      "Docs uses editorial typography, anchors, rules, and factual callouts."
+    ],
+    "rules": [
+      { "name": "The Centerpiece Rule", "body": "Keep supporting panels quiet; do not spread gradients, blur, and glow across every surface.", "section": "colors" },
+      { "name": "The Truthful State Rule", "body": "A connected wallet, funded reserve, or readable position is not proof of active protection.", "section": "components" },
+      { "name": "The Legibility Rule", "body": "Glass is approved for the full navbar's selected link and the shared compact scrolled navbar, not nested layers. Metrics, primary actions and supporting panels remain opaque.", "section": "elevation" }
+    ],
+    "dos": [
+      "Preserve the approved blue silk material and wallet-button appearance.",
+      "Keep state labels, network identities, and testnet limitations explicit.",
+      "Use local official brand assets with their original proportions.",
+      "Update the design reference after implementation and verification."
+    ],
+    "donts": [
+      "Never render simulated balances or latency as live data.",
+      "Do not claim rendered contrast, responsive, or wallet-extension verification from SSR tests.",
+      "Do not treat proposals or legacy unused CSS as implemented visual decisions.",
+      "Do not attribute the single-user callback reserve to unrelated wallets."
+    ]
+  }
+}

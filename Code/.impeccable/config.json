@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "frontend/src/pages.css"
+        ],
+        "createdAt": "2026-12-03T17:41:40.616Z",
+        "reason": "DESIGN.md specifies Docs callouts with a blue left edge and right-side corners. Finding predates the dashboard session."
+      }
+    ]
+  }
+}
