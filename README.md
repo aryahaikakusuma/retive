@@ -1,6 +1,24 @@
+<p align="center">
+  <img src="frontend/public/brands/retive-full.png" alt="Retive" width="280" />
+</p>
+
 # Retive
 
 Autonomous lending-position protection across Base Sepolia and Reactive Lasna. This repository separates the frontend from the smart contracts.
+
+## Contract addresses
+
+Live reads the verified V2 deployment. V1 addresses stay in the historical proof only.
+
+| Contract | Network | Address |
+| --- | --- | --- |
+| RetiveCallbackV2 | Base Sepolia (84532) | `0xAa8d06A329fc6c4E5277d32ba7E735Cb482D08cA` |
+| Collateral vault | Base Sepolia (84532) | `0x45DD2Dc842CDB84743626FB20258AF06fD65E3d8` |
+| V2 lending | Base Sepolia (84532) | `0x6Be88456308d2f3E91407485a4aFCda5f5262b4D` |
+| V2 token | Base Sepolia (84532) | `0x3e154907cbcA2A6B1D1cB8bB82769C6CCcf88989` |
+| RetiveReactiveV2 | Reactive Lasna (5318007) | `0xA41A6D130d6CCB0cC72F8D0FCaC87EB874769192` |
+
+Proof: [V2 deployment](contracts/docs/V2-DEPLOYMENT-PROOFS.md) · [V2 recovery](contracts/docs/V2-RECOVERY-PROOF.md).
 
 ```text
 frontend/    React + Vite Home, Dashboard, Docs, demo, and read-only Live mode
