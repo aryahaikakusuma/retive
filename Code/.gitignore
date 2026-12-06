@@ -1,0 +1,17 @@
+# Local dependencies, compiler outputs, and deployment artifacts
+lib/
+out/
+cache/
+broadcast/
+
+# Never commit secrets
+.env
+.env.*
+!.env.example
+*.keystore
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+*.local
+

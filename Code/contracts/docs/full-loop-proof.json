@@ -1,0 +1,75 @@
+{
+  "project": "Retive",
+  "status": "live-loop-verified",
+  "wallet": "0x9fBd7E89deCa5480619518f7cAd793E5c6FAbb53",
+  "contracts": {
+    "baseChainId": 84532,
+    "reactiveChainId": 5318007,
+    "lending": "0x53D8FC64116cC43A2F2e04E4805bD462dC6D0394",
+    "token": "0x6F9981238A8A3715f899931CEb19C9106B15d4Fe",
+    "reactive": "0x53D8FC64116cC43A2F2e04E4805bD462dC6D0394",
+    "callback": "0x4D1F33ab5d87679C203dF1A5eF0463fb48030E2C",
+    "system": "0x8888888888888888888888888888888888888888",
+    "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585"
+  },
+  "eventId": "0x21aa81f16af028fd540fa6bc7adcfe4011c40f56706e0534ce0ee3ea79e9fc21",
+  "origin": {
+    "chainId": 84532,
+    "transactionHash": "0xed1fb444ae83233806c27b127408642cc01b104d4d58da6dfe3975ac098b6dbc",
+    "receiptStatus": "0x1",
+    "blockNumber": 61144665,
+    "blockTimestamp": 1795150801,
+    "healthFactorAfterPriceDrop": "1200000000000000000"
+  },
+  "reaction": {
+    "chainId": 5318007,
+    "transactionHash": "0x260faa902b8d2239546aacac24eb9592d040e40e7fa3dbb4345ac79b87d0a163",
+    "receiptStatus": "0x1",
+    "blockNumberHex": "0x86102e",
+    "callbackGasLimit": 500000,
+    "originHashMatchedInProtectionRequested": true,
+    "callbackRequestRecipientMatched": true
+  },
+  "callback": {
+    "chainId": 84532,
+    "transactionHash": "0xd8a5868a29c323788e55186369a97cc8fba9bfc01dc99cf64bef12ce7a6c5b28",
+    "receiptStatus": "0x1",
+    "blockNumber": 61144670,
+    "blockTimestamp": 1795150802,
+    "transactionSender": "0xf7e866d726658f6c3f14b8ee537fe268a4d91ddb",
+    "transactionRecipient": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+    "matchingProtectionExecutedEventId": true,
+    "tokenTransferFrom": "0x4D1F33ab5d87679C203dF1A5eF0463fb48030E2C",
+    "tokenTransferTo": "0x53D8FC64116cC43A2F2e04E4805bD462dC6D0394",
+    "repaidTokenUnits": "250000000000000000",
+    "healthFactorBefore": "1200000000000000000",
+    "healthFactorAfter": "1600000000000000000"
+  },
+  "verifiedPostState": {
+    "collateralWei": "1000000000000000",
+    "debtTokenUnits": "750000000000000000",
+    "healthFactor": "1600000000000000000",
+    "mockPrice": "1500000000000000000000",
+    "repaymentReserveTokenUnits": "250000000000000000",
+    "callbackTokenBalance": "250000000000000000",
+    "protocolTokenBalance": "999999250000000000000000",
+    "reactiveNativeBalanceWei": "200981200000000000",
+    "callbackNativeBalanceWei": "998982247000000",
+    "reactiveFeeDebtWei": "0",
+    "callbackFeeDebtWei": "0"
+  },
+  "timing": {
+    "baseBlockDelta": 5,
+    "baseBlockTimestampDeltaSeconds": 1,
+    "timestampResolutionSeconds": 1,
+    "caveat": "One observed same-chain block-timestamp measurement, not guaranteed latency or a wall-clock benchmark."
+  },
+  "verificationNotes": [
+    "Receipt statuses, logs, contract settings, balances, and post-state were read from live RPCs.",
+    "ProtectionRequested references the exact origin hash; ProtectionExecuted carries the same eventId.",
+    "The callback receipt includes the actual token transfer, Repaid, HealthFactorUpdated, and ProtectionExecuted logs.",
+    "getCallbacks returned an empty array when checked; callback delivery was independently established from Base logs and its receipt.",
+    "The public Base RPC limits eth_getLogs to 200-block ranges; callback discovery used a bounded range.",
+    "No manual repayment was used."
+  ]
+}

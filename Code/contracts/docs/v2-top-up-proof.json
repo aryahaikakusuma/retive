@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "proofType": "live-v2-top-up-recovery",
+  "status": "verified",
+  "scope": "One testnet recovery cycle; not production safety or a latency guarantee. V2 Repay is not covered.",
+  "networks": {
+    "base": { "chainId": 84532, "rpc": "https://sepolia.base.org" },
+    "lasna": { "chainId": 5318007, "rpc": "https://lasna-rpc.rnk.dev/" }
+  },
+  "addresses": {
+    "protectedUser": "0x9fBd7E89deCa5480619518f7cAd793E5c6FAbb53",
+    "lending": "0x6Be88456308d2f3E91407485a4aFCda5f5262b4D",
+    "token": "0x3e154907cbcA2A6B1D1cB8bB82769C6CCcf88989",
+    "reactive": "0xA41A6D130d6CCB0cC72F8D0FCaC87EB874769192",
+    "callback": "0xAa8d06A329fc6c4E5277d32ba7E735Cb482D08cA",
+    "collateralVault": "0x45DD2Dc842CDB84743626FB20258AF06fD65E3d8",
+    "baseProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+    "lasnaSystem": "0x8888888888888888888888888888888888888888"
+  },
+  "configuration": {
+    "action": 2,
+    "actionName": "TopUp",
+    "configurationBlock": 66781375,
+    "triggerHealth": "1300000000000000000",
+    "targetHealth": "2000000000000000000",
+    "topUpCapWei": "250000000000000",
+    "callbackGasLimit": 500000
+  },
+  "trigger": {
+    "transactionHash": "0xbf5413aa9cea636fd692ee3acebf99cfb7b530a2bdf0512a850c64f32d5fe79c",
+    "receiptStatus": "0x1",
+    "block": 66786587,
+    "blockHash": "0x05cf90817c3d1fd4ef59c0f7bdad3af654add16ff770d448a189682dd00c145f",
+    "timestamp": 1796279186,
+    "timestampMs": 1796279186200,
+    "senderNonce": 16,
+    "valueWei": "0",
+    "priceBefore": "2000000000000000000000",
+    "priceAfter": "1625000000000000000000",
+    "healthLogIndex": 16,
+    "gasUsed": 35279,
+    "effectiveGasPriceWei": "6000000",
+    "l1FeeWei": "19230",
+    "l1PlusL2FeeWei": "211674019230"
+  },
+  "cycles": [
+    {
+      "step": 1,
+      "eventId": "0x40fb4d3cf34caf1b9c04e67426801d6297a885f0d0690488038cc771fb6c8344",
+      "sourceTransactionHash": "0xbf5413aa9cea636fd692ee3acebf99cfb7b530a2bdf0512a850c64f32d5fe79c",
+      "sourceBlock": 66786587,
+      "sourceBlockHash": "0x05cf90817c3d1fd4ef59c0f7bdad3af654add16ff770d448a189682dd00c145f",
+      "sourceHealthLogIndex": 16,
+      "reaction": {
+        "transactionHash": "0xfb43afdedb3261213d55d633f395f4d321e325ae6c5bf657b6530b73e762bbb0",
+        "receiptStatus": "0x1", "type": "r", "block": 9834011,
+        "blockHash": "0xbe9b290d09da2daab9fc8111b8a0a6bfeb3dd04ccf47e395beb2b221c8f2e61a",
+        "gasUsed": 110562
+      },
+      "callback": {
+        "transactionHash": "0x3ddaac58bd607b507da3f0364e0fe2dd02ae0a8bbffb6793c6cc10a7380c090b",
+        "receiptStatus": "0x1", "block": 66786595,
+        "blockHash": "0x6b36ac1b04d18e04ef9c3a99ca549b8350d2571beae7ca422eb0dbd0303e27cd",
+        "timestamp": 1796279187, "timestampMs": 1796279187800,
+        "gasUsed": 188941, "effectiveGasPriceWei": "6000000", "l1FeeWei": "36047",
+        "outcome": "ProtectionExecuted", "outcomeLogIndex": 55, "action": 2,
+        "amountWei": "250000000000000",
+        "healthBefore": "1300000000000000000", "healthAfter": "1625000000000000000",
+        "collateralAddedLogIndex": 52, "healthLogIndex": 53, "toppedUpLogIndex": 54
+      },
+      "processed": true
+    },
+    {
+      "step": 2,
+      "eventId": "0x89ae154fbfab12ebff2555effc01c4c6be3e530afe42cd7ee8b0c82ba59c4824",
+      "sourceTransactionHash": "0x3ddaac58bd607b507da3f0364e0fe2dd02ae0a8bbffb6793c6cc10a7380c090b",
+      "sourceBlock": 66786595,
+      "sourceBlockHash": "0x6b36ac1b04d18e04ef9c3a99ca549b8350d2571beae7ca422eb0dbd0303e27cd",
+      "sourceHealthLogIndex": 53,
+      "reaction": {
+        "transactionHash": "0x3cf295f3175805980b542e2df7ec77ffb9e23b889a5366ec76fbf4569886e47a",
+        "receiptStatus": "0x1", "type": "r", "block": 9834012,
+        "blockHash": "0xb560666cb17638c30880ca492fee6143bd8208910bd1f9d0d424dba2aefb7fbc",
+        "gasUsed": 110574
+      },
+      "callback": {
+        "transactionHash": "0xd5c80ab100a8576d080a7617a93c1bce3b812f48fd6def5282557ee078e8af88",
+        "receiptStatus": "0x1", "block": 66786600,
+        "blockHash": "0x1303e4d0d1ce25d11d319e7636959a9552bb300dbb08dc1188c837b7a5635ca6",
+        "timestamp": 1796279188, "timestampMs": 1796279188800,
+        "gasUsed": 173678, "effectiveGasPriceWei": "6000000", "l1FeeWei": "36047",
+        "outcome": "ProtectionExecuted", "outcomeLogIndex": 45, "action": 2,
+        "amountWei": "250000000000000",
+        "healthBefore": "1625000000000000000", "healthAfter": "1950000000000000000",
+        "collateralAddedLogIndex": 42, "healthLogIndex": 43, "toppedUpLogIndex": 44
+      },
+      "processed": true
+    },
+    {
+      "step": 3,
+      "eventId": "0xe1adaf50a1dab883cc5cb4f6ddc35657d9317c2f159a0692cac7e035cfb2e08f",
+      "sourceTransactionHash": "0xd5c80ab100a8576d080a7617a93c1bce3b812f48fd6def5282557ee078e8af88",
+      "sourceBlock": 66786600,
+      "sourceBlockHash": "0x1303e4d0d1ce25d11d319e7636959a9552bb300dbb08dc1188c837b7a5635ca6",
+      "sourceHealthLogIndex": 43,
+      "reaction": {
+        "transactionHash": "0x5c6f78a14d5cd6f3671d88b7cbda2d8f4107ad67e1fb53561ec40da3e061ea06",
+        "receiptStatus": "0x1", "type": "r", "block": 9834013,
+        "blockHash": "0xcc5b386197234cde5ba72650423e3ae5d6aadf48d4b03195d055e35184b724e3",
+        "gasUsed": 110550
+      },
+      "callback": {
+        "transactionHash": "0x4d8ccd34980ceefefd2557b8ad1a423aa80f11ecd1a21540517e19c90498e714",
+        "receiptStatus": "0x1", "block": 66786606,
+        "blockHash": "0x182e68e4b731daec04eb96266f760472dc13d5ebf009bbb7d74614f9f599dc11",
+        "timestamp": 1796279190, "timestampMs": 1796279190000,
+        "gasUsed": 175913, "effectiveGasPriceWei": "6000000", "l1FeeWei": "36820",
+        "outcome": "ProtectionExecuted", "outcomeLogIndex": 63, "action": 2,
+        "amountWei": "38461538461539",
+        "healthBefore": "1950000000000000000", "healthAfter": "2000000000000000700",
+        "collateralAddedLogIndex": 60, "healthLogIndex": 61, "toppedUpLogIndex": 62
+      },
+      "processed": true
+    },
+    {
+      "step": 4,
+      "eventId": "0x4f143ae6220fd9d42a197220bed69e3088cb27f8f107db1df4979dab3f406f13",
+      "sourceTransactionHash": "0x4d8ccd34980ceefefd2557b8ad1a423aa80f11ecd1a21540517e19c90498e714",
+      "sourceBlock": 66786606,
+      "sourceBlockHash": "0x182e68e4b731daec04eb96266f760472dc13d5ebf009bbb7d74614f9f599dc11",
+      "sourceHealthLogIndex": 61,
+      "reaction": {
+        "transactionHash": "0x0c108332c4e6eca349fef4381bb0681d66e739cb10eef89fa3656161e42c535e",
+        "receiptStatus": "0x1", "type": "r", "block": 9834014,
+        "blockHash": "0x25a2d3a3972857e804fe405b4f036b2c0f9b1a0da211f59b5f00b012d38dfae0",
+        "gasUsed": 110586
+      },
+      "callback": {
+        "transactionHash": "0xc6aec81bdd0fb13ec24783208c416234c644b96ad32de947142fac742b02ff8a",
+        "receiptStatus": "0x1", "block": 66786611,
+        "blockHash": "0xd85dd57dd52c982435442292feb3b634a819b046f2e3d434515229d9d46ac17a",
+        "timestamp": 1796279191, "timestampMs": 1796279191000,
+        "gasUsed": 122544, "effectiveGasPriceWei": "6000000", "l1FeeWei": "36820",
+        "outcome": "ProtectionSkipped", "outcomeLogIndex": 24,
+        "skipReason": 3, "skipReasonName": "Healthy", "amountWei": "0"
+      },
+      "processed": true
+    }
+  ],
+  "historicalStateCheckpoints": [
+    { "baseBlock": 66786586, "collateralWei": "1000000000000000", "debt": "1000000000000000000", "health": "1600000000000000000", "vaultReserveWei": "600000000000000", "repaymentReserve": "500000000000000000", "recoveryActive": false },
+    { "baseBlock": 66786587, "collateralWei": "1000000000000000", "debt": "1000000000000000000", "health": "1300000000000000000", "vaultReserveWei": "600000000000000", "repaymentReserve": "500000000000000000", "recoveryActive": false },
+    { "baseBlock": 66786595, "collateralWei": "1250000000000000", "debt": "1000000000000000000", "health": "1625000000000000000", "vaultReserveWei": "350000000000000", "repaymentReserve": "500000000000000000", "recoveryActive": true },
+    { "baseBlock": 66786600, "collateralWei": "1500000000000000", "debt": "1000000000000000000", "health": "1950000000000000000", "vaultReserveWei": "100000000000000", "repaymentReserve": "500000000000000000", "recoveryActive": true },
+    { "baseBlock": 66786606, "collateralWei": "1538461538461539", "debt": "1000000000000000000", "health": "2000000000000000700", "vaultReserveWei": "61538461538461", "repaymentReserve": "500000000000000000", "recoveryActive": false },
+    { "baseBlock": 66786611, "collateralWei": "1538461538461539", "debt": "1000000000000000000", "health": "2000000000000000700", "vaultReserveWei": "61538461538461", "repaymentReserve": "500000000000000000", "recoveryActive": false }
+  ],
+  "finalState": {
+    "baseSnapshotBlock": 66786782,
+    "lasnaSnapshotBlock": 9834239,
+    "price": "1625000000000000000000",
+    "collateralWei": "1538461538461539",
+    "debt": "1000000000000000000",
+    "health": "2000000000000000700",
+    "action": 2,
+    "recoveryActive": false,
+    "repaymentReserve": "500000000000000000",
+    "callbackTokenBalance": "500000000000000000",
+    "vaultReserveWei": "61538461538461",
+    "vaultNativeBalanceWei": "61538461538461",
+    "vaultDepletionNonce": "0",
+    "callbackExecutionBalanceWei": "992962723600000",
+    "reactiveExecutionBalanceWei": "159615400000000000",
+    "callbackProxyDebt": "0",
+    "reactiveSystemDebt": "0"
+  },
+  "executionFunding": {
+    "baseBeforeBlock": 66786586, "baseAfterBlock": 66786611,
+    "callbackBalanceBeforeWei": "998253151600000", "callbackBalanceAfterWei": "992962723600000",
+    "callbackBalanceDecreaseWei": "5290428000000",
+    "lasnaBeforeBlock": 9834010, "lasnaAfterBlock": 9834014,
+    "reactiveBalanceBeforeWei": "219871800000000000", "reactiveBalanceAfterWei": "159615400000000000",
+    "reactiveBalanceDecreaseWei": "60256400000000000",
+    "note": "Execution-funding balance decreases include the terminal skip. They are separate from protection spending and are not the same measurement as outer transaction receipt fees."
+  },
+  "totals": {
+    "topUpSpendWei": "538461538461539",
+    "spendingCallbacks": 3,
+    "skippedCallbacks": 1,
+    "reactiveTransactions": 4,
+    "callbackGasUsedIncludingProxy": [188941, 173678, 175913, 122544]
+  },
+  "timing": {
+    "source": "Base RPC block timestampMs; timestamp is separately recorded at whole-second resolution",
+    "triggerToFirstSpendMs": 1600,
+    "triggerToFinalSpendMs": 3800,
+    "triggerToTerminalSkipMs": 4800,
+    "triggerToFinalSpendBlocks": 19,
+    "wholeSecondTimestampDeltaToFinalSpend": 4,
+    "claim": "One observed testnet run; no guaranteed latency or production benchmark."
+  },
+  "subscription": {
+    "filterVersion": 23172,
+    "filterId": "0x26855d2273bd3b0dfa71169dcffc5bca",
+    "originChainId": 84532,
+    "healthTopic": "0xb915826c98c239d7f781f1dfc312a21f2dbf81c03bbdacc3305a35dcfe27e56f",
+    "indexedUserTopic": "0x0000000000000000000000009fbd7e89deca5480619518f7cad793e5c6fabb53",
+    "active": true
+  },
+  "verification": {
+    "method": "Public RPC receipts, transactions, logs, block headers, historical eth_call and balances; no sensitive cache artifacts.",
+    "eventIdFormula": "keccak256(abi.encode(chainId, lending, sourceBlockHash, sourceTxHash, sourceLogIndex))",
+    "independentlyRecomputedEventIds": 4,
+    "systemRequestsAndDeliveredProxyPayloadsMatched": true,
+    "matchedVaultAndCollateralLogs": true,
+    "historicalStateCheckpointsVerified": 6,
+    "terminalSkipEmitsNoCollateralOrVaultLogs": true,
+    "v1ProofSha256": {
+      "TRANSACTION-PROOFS.md": "1CC62F1FACE575371A80A2C849BD7C3417D6901F0511EA38711EFDEA6A416E69",
+      "full-loop-proof.json": "EC34031F82958E6A75A70F33C862FD99B8B942F1D92AD94D5E1A43ADAC680676"
+    }
+  }
+}
